@@ -1,0 +1,11 @@
+C:\dev\card-game-solution\domain\CardGame.Domain\bin\Debug\net8.0\CardGame.Domain.deps.json
+C:\dev\card-game-solution\domain\CardGame.Domain\bin\Debug\net8.0\CardGame.Domain.dll
+C:\dev\card-game-solution\domain\CardGame.Domain\bin\Debug\net8.0\CardGame.Domain.pdb
+C:\dev\card-game-solution\domain\CardGame.Domain\obj\Debug\net8.0\CardGame.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\dev\card-game-solution\domain\CardGame.Domain\obj\Debug\net8.0\CardGame.Domain.AssemblyInfoInputs.cache
+C:\dev\card-game-solution\domain\CardGame.Domain\obj\Debug\net8.0\CardGame.Domain.AssemblyInfo.cs
+C:\dev\card-game-solution\domain\CardGame.Domain\obj\Debug\net8.0\CardGame.Domain.csproj.CoreCompileInputs.cache
+C:\dev\card-game-solution\domain\CardGame.Domain\obj\Debug\net8.0\CardGame.Domain.dll
+C:\dev\card-game-solution\domain\CardGame.Domain\obj\Debug\net8.0\refint\CardGame.Domain.dll
+C:\dev\card-game-solution\domain\CardGame.Domain\obj\Debug\net8.0\CardGame.Domain.pdb
+C:\dev\card-game-solution\domain\CardGame.Domain\obj\Debug\net8.0\ref\CardGame.Domain.dll

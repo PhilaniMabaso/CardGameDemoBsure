@@ -1,0 +1,17 @@
+C:\dev\card-game-solution\infrastructure\CardGame.Infrastructure\bin\Debug\net8.0\CardGame.Infrastructure.deps.json
+C:\dev\card-game-solution\infrastructure\CardGame.Infrastructure\bin\Debug\net8.0\CardGame.Infrastructure.runtimeconfig.json
+C:\dev\card-game-solution\infrastructure\CardGame.Infrastructure\bin\Debug\net8.0\CardGame.Infrastructure.dll
+C:\dev\card-game-solution\infrastructure\CardGame.Infrastructure\bin\Debug\net8.0\CardGame.Infrastructure.pdb
+C:\dev\card-game-solution\infrastructure\CardGame.Infrastructure\bin\Debug\net8.0\CardGame.Domain.dll
+C:\dev\card-game-solution\infrastructure\CardGame.Infrastructure\bin\Debug\net8.0\CardGame.Domain.pdb
+C:\dev\card-game-solution\infrastructure\CardGame.Infrastructure\obj\Debug\net8.0\CardGame.Infrastructure.csproj.AssemblyReference.cache
+C:\dev\card-game-solution\infrastructure\CardGame.Infrastructure\obj\Debug\net8.0\CardGame.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\dev\card-game-solution\infrastructure\CardGame.Infrastructure\obj\Debug\net8.0\CardGame.Infrastructure.AssemblyInfoInputs.cache
+C:\dev\card-game-solution\infrastructure\CardGame.Infrastructure\obj\Debug\net8.0\CardGame.Infrastructure.AssemblyInfo.cs
+C:\dev\card-game-solution\infrastructure\CardGame.Infrastructure\obj\Debug\net8.0\CardGame.Infrastructure.csproj.CoreCompileInputs.cache
+C:\dev\card-game-solution\infrastructure\CardGame.Infrastructure\obj\Debug\net8.0\CardGame.FD950D32.Up2Date
+C:\dev\card-game-solution\infrastructure\CardGame.Infrastructure\obj\Debug\net8.0\CardGame.Infrastructure.dll
+C:\dev\card-game-solution\infrastructure\CardGame.Infrastructure\obj\Debug\net8.0\refint\CardGame.Infrastructure.dll
+C:\dev\card-game-solution\infrastructure\CardGame.Infrastructure\obj\Debug\net8.0\CardGame.Infrastructure.pdb
+C:\dev\card-game-solution\infrastructure\CardGame.Infrastructure\obj\Debug\net8.0\CardGame.Infrastructure.genruntimeconfig.cache
+C:\dev\card-game-solution\infrastructure\CardGame.Infrastructure\obj\Debug\net8.0\ref\CardGame.Infrastructure.dll

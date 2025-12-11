@@ -1,0 +1,113 @@
+{
+
+  "$schema": "https://json.schemastore.org/angular.json",
+
+  "version": 1,
+
+  "projects": {
+
+    "card-game-ui": {
+
+      "projectType": "application",
+
+      "root": "",
+
+      "sourceRoot": "src",
+
+      "architect": {
+
+        "build": {
+
+          "builder": "@angular-devkit/build-angular:browser",
+
+          "options": {
+
+            "outputPath": "dist/card-game-ui",
+
+            "index": "src/index.html",
+
+            "main": "src/main.ts",
+
+            "polyfills": ["zone.js"],
+
+            "tsConfig": "tsconfig.app.json",
+
+            "assets": [],
+
+            "styles": ["src/styles.scss"],
+
+            "scripts": []
+
+          },
+
+          "configurations": {
+
+            "production": {
+
+              "optimization": true,
+
+              "extractLicenses": true
+
+            },
+
+            "development": {
+
+              "optimization": false,
+
+              "extractLicenses": false,
+
+              "sourceMap": true
+
+            }
+
+          },
+
+          "defaultConfiguration": "development"
+
+        },
+
+        "serve": {
+
+          "builder": "@angular-devkit/build-angular:dev-server",
+
+          "options": {
+
+            "buildTarget": "card-game-ui:build",
+
+            "port": 4200
+
+          },
+
+          "configurations": {
+
+            "development": {
+
+              "buildTarget": "card-game-ui:build:development"
+
+            },
+
+            "production": {
+
+              "buildTarget": "card-game-ui:build:production"
+
+            }
+
+          },
+
+          "defaultConfiguration": "development"
+
+        }
+
+      }
+
+    }
+
+  },
+
+  "cli": {
+
+    "analytics": "3bdd6c33-4d63-4c46-8a62-96d8fd2db00b"
+
+  }
+
+}

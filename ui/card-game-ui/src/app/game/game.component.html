@@ -1,0 +1,43 @@
+<div class="controls">
+  <button (click)="newGame()">New Game</button>
+  <button (click)="loadHistory()">View Past Games</button>
+</div>
+
+@if (error) {
+  <div class="error">{{ error }}</div>
+}
+
+@if (current) {
+  <h3>Game {{ current.id }} ({{ current.createdAt | date:'short' }})</h3>
+  <div class="players">
+    @for (p of current.players; track p.seat) {
+      <div class="player" [class.winner]="isWinner(p)">
+        <h4>Seat {{ p.seat }} — {{ p.name }}</h4>
+        <div class="cards">
+          @for (c of p.cards; track c.rank) {
+            <div class="card">
+              {{ c.rank }} of {{ c.suit }} ({{ c.value }})
+            </div>
+          }
+        </div>
+        <div class="score">
+          Hand sum: {{ p.score.handSum }}
+          @if (hasTie(p)) {
+            <span>— Suit score: {{ p.score.suitProduct }}</span>
+          }
+        </div>
+      </div>
+    }
+  </div>
+}
+
+@if (history.length > 0) {
+  <div class="history">
+    <h3>Past games</h3>
+    <ul>
+      @for (g of history; track g.id) {
+        <li>{{ g.id }} — {{ g.createdAt | date:'short' }}</li>
+      }
+    </ul>
+  </div>
+}
